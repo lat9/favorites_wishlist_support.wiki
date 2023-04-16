@@ -51,6 +51,6 @@ When a customer is viewing _their_ favorites, each favorites' group's heading co
 - _Edit_. This button enables the customer to make changes to the group's name, public visibility and comments.
 - _Make Default_. This button enables the customer to quickly change their default favorites' group.
 
-Each favorites' group that contains at least one product also includes a control (the + or - on the left-most edge of the group's label) that enables the customer to show (clicking **+**) or hide (clicking **-**) all products in that group.
+Each favorites' group that contains at least one product also includes buttons that enable the customer to show or hide all products in that group.
 ## Favorite Products
 When the customer is viewing _their_ favorites, each favorite product includes a dropdown selection identifying the Priority of their "wish". Changing a selection auto-submits the form to make the requested change.
