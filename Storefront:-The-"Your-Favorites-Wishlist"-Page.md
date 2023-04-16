@@ -13,7 +13,7 @@ The text that displays at the top of the page is present in two language-definit
 1. You cannot "Edit", "Remove" or change the default for any of the other customer's favorites' groups.
 1. You cannot change a favorite product's priority.
 
-![image](https://user-images.githubusercontent.com/2685585/232266731-7f22db54-a7fc-4db3-b997-041687a96f57.png)
+![image](https://user-images.githubusercontent.com/2685585/232323119-2b6a6d38-0103-4766-b1e6-eec89aeb365b.png)
 
 # The _Share Your Favorites Wishlist_ Link
 Clicking this button results in a CSS-positioned pop-up to be displayed. That pop-up includes a link to the currently logged-in customer's Favorites Wishlist, which they can copy from the pop-up display and include in an email to friends and family!
@@ -38,10 +38,12 @@ Additional actions are provided to enable the customer to manage his/her favorit
 This action, provided _only_ when the customer is viewing a friend's favorites, allows the customer to view _their own_ favorites.
 ## Find Friends' Favorites
 This action allows the logged-in customer to search for their friends' publically viewable favorites on your site. When the action is selected, additional form fields are presented. The customer provides their friend's first and last names and email address to locate the friend's favorites.
-![image](https://user-images.githubusercontent.com/2685585/232267131-209a15f7-42f6-4217-9778-41a95aac5dfd.png)
+
+![image](https://user-images.githubusercontent.com/2685585/232323279-dedb32e7-43e8-43e3-b686-fec463be6f63.png)
 ## Create a Group
 A customer uses this action to create a new favorites' group. When the action is selected, additional form fields are presented. The customer supplies a name for the new group (no HTML is allowed), identifies the group's public and default status and supplies an (optional) comment for the favorites' group.
-![image](https://user-images.githubusercontent.com/2685585/232268504-15b9de40-317b-4587-86c0-41f757f594df.png)
+
+![image](https://user-images.githubusercontent.com/2685585/232323320-57ac4ff5-734e-4f08-9a2a-a9d4cd545dd0.png)
 ## Favorites' Groups
 When a customer is viewing _their_ favorites, each favorites' group's heading contains one or more additional buttons, allowing the customer to make changes to that specific group.
 
