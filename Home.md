@@ -1,0 +1,1 @@
+Starting with v6.0.0 of the [Favorites Wishlist](https://vinosdefrutastropicales.com/index.php?main_page=product_info&cPath=2_8&products_id=56), the majority of the plugin's documentation is moving online to reduce the 'footprint' of its distribution zip-file.
