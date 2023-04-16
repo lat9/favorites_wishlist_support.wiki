@@ -28,5 +28,6 @@ Enable Debug? | Controls whether (true) or not (false) the store-side processing
 
 # Reports :: View Favorites Wishlist
 Starting with v1.2.0 of this plugin, this admin-level tool allows you to view the current contents of your customers' wishlists. That tool displays the most-popular items first, with links to both the associated product and customer pages.
-![image](https://user-images.githubusercontent.com/2685585/232265361-d305da43-917f-4b58-986f-073746998743.png)
+
+![image](https://user-images.githubusercontent.com/2685585/232323968-4ebcbd86-0271-4e2f-857e-e6ab493aeed8.png)
 
